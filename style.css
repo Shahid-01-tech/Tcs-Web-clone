@@ -1,0 +1,878 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html, body{
+    height: 100%;
+    width: 100%;
+    font-family: 'Bricolage Grotesque', sans-serif;
+}
+
+  @font-face {
+    font-family: 'Houschka Rounded Alt ';
+    src: local('Houschka Rounded Alt  Regular 6'), local('Houschka-Rounded-Alt--Regular-6'),
+        url('HouschkaRoundedAlt-Regular6.woff2') format('woff2'),
+        url('HouschkaRoundedAlt-Regular6.woff') format('woff'),
+        url('HouschkaRoundedAlt-Regular6.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+  }
+header{
+    height: 12%;
+    width: 100%;
+    background-color: black;
+    position: fixed;
+    display: flex;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+}
+.logo{
+    height: 100%;
+    width: 17%;
+    padding-left: 4%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+.links{
+    height: 100%;
+    width: 46%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding-left: 50px;
+    
+}
+.links a{
+    color: white;
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: 500;
+}
+.btn{
+    height: 100%;
+    width: 37%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    
+}
+.btn a{
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 500;
+    margin-right: 30px;
+}
+.btn a img{
+    height: 60px;
+}
+.btn a:nth-child(1){
+    font-size: 30px;
+}
+
+.hero{
+    height: 100%;
+    width: 100%;
+    position: fixed;
+    z-index: -1;
+}
+.hero video{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+.overlay{
+    height: 100%;
+    width: 100%;
+    
+    background-color: transparent;
+}
+.overlay button{
+    position: absolute;
+    bottom: -25px;
+    left: 40%;
+    transform: translate(-50%, -50%);
+    padding: 15px 30px;
+    font-size: 20px;
+    background-color:#005B9C;
+    color: white;
+    border-radius: 40px;
+    border: 2px solid #005B9C;
+    cursor: pointer;
+}
+.block1{
+    height: 120%;
+    width: 100%;
+    background-color: #FFFFFF;
+    position: relative;
+}
+.block1 .content{
+    height: fit-content;
+    width: 100%;
+    padding-left: 5%;
+    
+    font-size: 30px;
+    font-family: 'Houschka Rounded Alt ';
+    position: absolute;
+    top: 10%;
+}
+.block1 .content h1{
+    font-size: 50px;
+    font-weight: 200;
+}
+.block1 .content .arrow{
+    position: absolute;
+    right: 9%;
+    top: 30%;
+    font-size: 30px;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.block1 .c1{
+    height: 70%;
+    width: 28%;
+    
+    position: absolute;
+    left: 5%;
+    bottom: 10%;
+    border-radius: 10px;
+    overflow: hidden;
+}
+.block1 img{
+    height: 45%;
+    width: 100%;
+    object-fit: cover;
+    object-position: center;
+
+}
+.block1 .c2{
+    height: 70%;
+    width: 28%;
+    
+    position: absolute;
+    left: 35%;
+    bottom: 10%;
+    border-radius: 10px;
+    overflow: hidden;
+}
+.block1 .c3{
+    height: 70%;
+    width: 28%;
+    
+    border-radius: 10px;
+    position: absolute;
+    left: 65%;
+    bottom: 10%;
+    overflow: hidden;
+}
+.text{
+    height: 30%;
+    width: 100%;
+    font-family: 'Houschka Rounded Alt ';
+    font-weight: 100;
+    text-decoration: none;
+    margin-top: 15px;
+    
+}
+.text h1{
+    font-size: 40px;
+    font-weight: 200;
+}
+.text h2{
+    font-family: 'Bricolage Grotesque', sans-serif;
+    font-size: 20px;
+    font-weight: lighter;
+    margin-top: 10px;
+}
+.read-more{
+    height: 10%;
+    width: 100%;
+    position: relative;
+    gap: 10px;
+    margin-top: 60px;
+    
+}
+.read-more p{
+    font-size: 20px;
+    font-weight: 500;
+    position: absolute;
+    top: 10%;
+    left: 0;
+}
+.read-more i{
+    position: absolute;
+    top: 10%;
+    right: 5%;
+    font-size: 20px;
+}
+.read-more hr{
+    position: absolute;
+    bottom: 10%;
+    left: 0;
+    width: 100%;
+    border: none;
+    border-top: 2px solid #EEEEF0;
+}
+
+
+.block1 .c4{
+    height: 70%;
+    width: 5%;
+    
+    position: absolute;
+    left: 95%;
+    bottom: 10%;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.block2{
+    height: 100%;
+    width: 100%;
+    background-color: #000000;
+    position: relative;
+}
+.block2 .content{
+    height: fit-content;
+    width: 100%;
+    padding-left: 5%;
+    color: white;
+    font-size: 23px;
+    font-family: 'Houschka Rounded Alt ';
+    position: absolute;
+    top: 10%;
+    font-weight: 100;
+}
+.block2 .c1{
+    height: 65%;
+    width: 29%;
+    color: white;
+    position: absolute;
+    left: 5%;
+    bottom: 10%;
+    background-color: #333737;
+    overflow: hidden;
+}
+.block2 .c2{
+    height: 65%;
+    width: 29%;
+    color: white;
+    position: absolute;
+    left: 36%;
+    bottom: 10%;
+    background-color: #333737;
+    overflow: hidden;
+}
+.block2 .c3{
+    height: 65%;
+    width: 29%;
+    color: white;
+    position: absolute;
+    left: 67%;
+    bottom: 10%;
+    background-color: #333737;
+    overflow: hidden;
+}
+.block2 .text{
+    padding-left: 20px;
+    position: relative;
+}
+.block2 .text h2{
+    font-size: 18px;
+    font-weight: 400;
+    letter-spacing: 0.5px;
+    font-family: 'Bricolage Grotesque', sans-serif;
+    margin-top: 10px;
+}
+.block2 .text button{
+    position: absolute;
+    top: 45px;
+    right: 20px;
+    padding: 15px 15px;
+    font-size: 16px;
+    background-color: #4F84C4;
+    color: white;
+    border-radius: 50%;
+    border: 2px solid #4F84C4;
+    cursor: pointer;
+}
+.block2 img{
+    height: 50%;
+    width: 100%;
+    object-fit: cover;
+    object-position: center;
+
+}
+.block3{
+    height: 120%;
+    width: 100%;
+    background-color: #FFFFFF;
+    position: relative;
+}
+.block3 .content{
+    height: fit-content;
+    width: 100%;
+    padding-left: 5%;
+    
+    font-size: 30px;
+    font-family: 'Houschka Rounded Alt ';
+    position: absolute;
+    top: 10%;
+}
+.block3 .content h1{
+    font-size: 50px;
+    font-weight: 200;
+}
+.block3 .content .arrow{
+    position: absolute;
+    right: 7%;
+    top: 30%;
+    font-size: 23px;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.block3 .c1{
+    height: 75%;
+    width: 28%;
+    background-image: url(https://s7ap1.scene7.com/is/image/TCSCOMprod/equi-card?wid=665&hei=635&dpr=off);
+    background-position: center;
+    background-size: cover;
+    position: absolute;
+    left: 5%;
+    bottom: 5%;
+    
+    overflow: hidden;
+}
+.block3 img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    object-position: center;
+
+}
+.block3 .c2{
+    height: 75%;
+    width: 28%;
+    background-image: url(https://s7ap1.scene7.com/is/image/TCSCOMprod/colruyt-card:Small?wid=719&hei=851&dpr=off);
+    background-position: center;
+    background-size: cover;
+    position: absolute;
+    left: 35%;
+    bottom: 5%;
+    
+    overflow: hidden;
+}
+.block3 .c3{
+    height: 75%;
+    width: 28%;
+    background-image: url(https://s7ap1.scene7.com/is/image/TCSCOMprod/merlin-card-upd:Small?wid=645&hei=763&dpr=off);
+    background-position: center;
+    background-size: cover;
+    position: absolute;
+    left: 65%;
+    bottom: 5%;
+    overflow: hidden;
+}
+.text-1{
+    height: 30%;
+    width: 100%;
+    font-family: 'Houschka Rounded Alt ';
+    font-weight: 100;
+    text-decoration: none;
+    padding-left: 25px;
+    padding-right: 20px;
+    margin-top: 15px;
+    position: absolute;
+    bottom: 0;
+    color: white;
+    background-color: rgba(0, 0, 0, 0.5);  
+    
+}
+.text-1 h1{
+    font-size: 40px;
+    font-weight: 200;
+}
+.text-1 h2{
+    font-family: 'Bricolage Grotesque', sans-serif;
+    font-size: 20px;
+    font-weight: lighter;
+    margin-top: 10px;
+
+}
+.read-more-1{
+    height: 5%;
+    width: 30%;
+    left: 17px;
+    position: absolute;
+    bottom: 10px;
+    gap: 10px;
+    text-transform: uppercase;
+    font-family: 'Bricolage Grotesque', sans-serif;
+    font-size: 18px;
+    margin-top: 60px;
+    color: white;
+    margin-left: 10px;
+    
+}
+.read-more-1:hover{
+    
+    cursor: pointer;
+    border-bottom: 3px solid #4F84C4;
+}
+
+
+
+
+.block3 .c4{
+    height: 75%;
+    width: 5%;
+    background-image: url(https://s7ap1.scene7.com/is/image/TCSCOMprod/deutsche-bank-testimonial-card:Small?wid=719&hei=850&dpr=off);
+    background-position: center;
+    background-size: cover;
+    position: absolute;
+    left: 95%;
+    bottom: 5%;
+    
+    overflow: hidden;
+}
+.block4{
+    height: 130%;
+    width: 100%;
+    background-color: #F4F3F9;
+    position: relative;
+}
+.block4 .content{
+    height: fit-content;
+    width: 100%;
+    padding-left: 5%;
+    color: black;
+    font-size: 23px;
+    font-family: 'Houschka Rounded Alt ';
+    position: absolute;
+    top: 10%;
+    font-weight: light;
+}
+.block4 .image{
+    height: 70%;
+    width: 53.5%;
+   background-color: #FFFFFF;
+    position: absolute;
+    left: 5%;
+    bottom: 8%;
+   
+}
+.block4 .title{
+    height: 70%;
+    width: calc(100% - 53.5% - 10%);
+    position: absolute;
+    
+    right: 5%;
+    bottom: 8%;
+    color: white;
+    
+}
+.block4 #uk-flag{
+    height: 7%;
+    width: 8%;
+    top: 2%;
+    left: 2%;
+    object-fit: cover;
+    object-position: center;
+    position: absolute;
+}
+
+.title h1{
+    font-size: 35px;
+    font-weight: 200;
+    transform: rotate(-90deg);
+    color: #4E84C4;
+    border-bottom: 1px solid #DEE2E6;
+    
+}
+.image h1{
+    font-size: 37px;
+    font-weight: 200;
+    transform: rotate(-90deg);
+    color: #4E84C4;
+    position: absolute;
+    top: 50%;
+    left: -23%;
+    
+}
+.image-content{
+    height: 100%;
+    width: 80%;
+    left: 10%;
+    position: absolute;
+    bottom: 0;
+    color: white;
+    background-color: #FFFFFF;  
+}
+.image-content h2:nth-child(1){
+    font-size: 40px;
+    font-weight: lighter;
+    color: #000000;
+    font-family: 'Bricolage Grotesque', sans-serif;
+}
+.image-content h2:nth-child(2){
+    margin-top: 4%;
+    font-size: 30px;
+    font-weight: lighter;
+    color: #000000;
+    font-family: 'Bricolage Grotesque', sans-serif;
+}
+.image-content img{
+    width: 100%;
+    height: 55%;
+    object-position: center;
+    object-fit: cover;
+    position: absolute;
+    top: 18%;
+    border-radius: 10px;
+}
+.image-content p{
+    position: absolute;
+    top: 75%;
+    color: #000000;
+    font-size: 20px;
+    letter-spacing: 0.7px;
+    left: 0%;
+}
+.read-more-2{
+    height: fit-content;
+    width: 100%;
+    position: absolute;
+    color: #000000;
+    text-transform: uppercase;
+    bottom: 9%;
+    font-size: 14px;
+}
+.read-more-2 i{
+    position: absolute;
+    bottom: 9%;
+    left: 100%;
+}
+.title h1:nth-child(1){
+    position: absolute;
+    bottom: 30%;
+    left: -23%;
+}
+.title h1:nth-child(2){
+    position: absolute;
+    bottom: 42%;
+    left: -23%;  
+}
+.title h1:nth-child(3){
+    position: absolute;
+    bottom: 44.5%;
+    left: -10%;  
+}
+.title h1:nth-child(4){
+    position: absolute;
+    bottom: 32.5%;
+    left: 20%;  
+}
+.title h1:nth-child(5){
+    position: absolute;
+    bottom: 29.5%;
+    left: 40%;  
+}
+.title h1:nth-child(6){
+    position: absolute;
+    bottom: 19.5%;
+    left: 70%;  
+}
+.title span{
+    position: absolute;  
+    left: 110%;   
+}
+.block5{
+    height: 120%;
+    width: 100%;
+    background-color: #FFFFFF;
+    position: relative;
+}
+.block5 .content{
+    height: fit-content;
+    width: 100%;
+    padding-left: 5%;
+    
+    font-size: 25px;
+    font-family: 'Houschka Rounded Alt ';
+    position: absolute;
+    top: 10%;
+}
+.block5 .content h1{
+    font-size: 50px;
+    font-weight: 200;
+}
+.block5 .content .arrow{
+    position: absolute;
+    right: 7%;
+    top: 30%;
+    font-size: 23px;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.block5 .c1{
+    height: 67%;
+    width: 20%;
+    background-image: url(https://www.tcs.com/content/dam/global-tcs/en/images/home/spotlight-withimage-01.jpg);
+    background-position: center;
+    background-size: cover;
+    position: absolute;
+    left: 13%;
+    bottom: 10%;
+    border-radius: 10px;
+    overflow: hidden;
+}
+.block5 img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    object-position: center;
+
+}
+.block5 .c2{
+    height: 67%;
+    width: 20%;
+    background-image: url(https://www.tcs.com/content/dam/global-tcs/en/images/home/spotlight-withimage-02.jpg);
+    background-position: center;
+    background-size: cover;
+    position: absolute;
+    left: 37%;
+    bottom: 10%;
+    border-radius: 10px;
+    overflow: hidden;
+}
+.block5 .c3{
+    height: 67%;
+    width: 20%;
+    background-image: url(https://www.tcs.com/content/dam/global-tcs/en/images/home/spotlight-withimage-03.jpg);
+    background-position: center;
+    background-size: cover;
+    position: absolute;
+    left: 61%;
+    bottom: 10%;
+    border-radius: 10px;
+    overflow: hidden;
+}
+.block5 .c4{
+    height: 67%;
+    width: 15%;
+    background-image: url(
+https://www.tcs.com/content/dam/global-tcs/en/images/home/spotlight-withimage-04.jpg);
+    background-position: center;
+    background-size: cover;
+    position: absolute;
+    left: 85%;
+    bottom: 10%;
+    border-radius: 10px;
+    overflow: hidden;
+}
+.block5 .text-2{
+    height: 30%;
+    width: 100%;
+    font-family: 'Houschka Rounded Alt ';
+    font-weight: 100;
+    text-decoration: none;
+    padding-left: 25px;
+    padding-right: 20px;
+    margin-top: 15px;
+    position: absolute;
+    bottom: 0;
+    color: #a5a0a0;
+    background-color: rgba(0, 0, 0, 0.5);  
+    
+}
+.block5 .text-2 h1{
+    position: absolute;
+    font-size: 40px;
+    bottom: 6%;
+}
+.block6{
+    height: 80%;
+    width: 100%;
+    background-color: #000000;
+    position: relative;
+}
+.block6 .text-3{
+    height: 80%;
+    top: 13%;
+    width: 35%;
+    color: white;
+    font-family: 'Houschka Rounded Alt ';
+    font-size: 30px;
+    font-weight: 100;
+    position: absolute;
+    left: 14%;
+    padding-left: 5%;
+    display: flex;
+    align-items: center;
+   
+}
+.block6 .imag{
+    height: 60%;
+    width: 37%;
+    background-image: url(https://s7ap1.scene7.com/is/image/TCSCOMprod/27-3-26-TCSMarathon-career?wid=592&hei=333&dpr=off);
+    background-position: center;
+    background-size: cover;
+    position: absolute;
+    background-color: #4E84C4;
+    right: 12%;
+    border-radius: 10px;
+    top: 25%;
+    
+}
+
+.text-3 p{
+    font-size: 18px;
+    font-weight: 800;
+    color: white;
+    position: absolute;
+    letter-spacing: 1.5px;
+    top: 3%;
+    left: 5%;
+}
+.text-3 h2{
+    font-size: 40px;
+    font-weight: 200;
+    color: white;
+    position: absolute;
+    top: 10%;
+    left: 5%;
+}
+.text-3 #careers-description{
+    font-size: 22px;
+    font-weight: 300;
+    letter-spacing: 1px;
+    color: white;
+    position: absolute;
+    top: 25%;
+    left: 5%;
+    width: 90%;
+}
+.text-3 h3{
+    font-size: 20px;
+    font-weight: 800;
+    color: white;
+    position: absolute;
+    bottom: 10%;
+    left: 5%;
+}
+.text-3 h3 button{
+    padding: 10px 15px;
+    font-size: 16px;
+    background-color: white;
+    color: white;
+    border-radius: 80px;
+    border: 2px solid white;
+    cursor: pointer;
+    margin-left: 20px;
+}
+.block7{
+    height: 70%;
+    width: 100%;
+    background-color: #1E2222;
+    position: relative;
+    border-bottom: 3px solid white;
+    
+}
+.content-block7{
+    height: 80%;
+    width: 50%;
+    top: 10%;
+    left: 25%;
+    text-align: center;
+    
+    justify-content: center;
+    
+    position: absolute;
+}
+.content-block7 h1{
+    font-size: 60px;
+    font-family: 'Houschka Rounded Alt ';
+    color: white;
+}
+.content-block7 p{
+    font-size: 20px;
+    color: white;
+    margin-left: 7%;
+    margin-right: 7%;
+    font-family: 'Bricolage Grotesque', sans-serif;
+    margin-top: 20px;
+}
+.content-block7 button{
+    padding: 15px 30px;
+    font-size: 20px;
+    background-color: #1E2222;
+    color: white;
+    border-radius: 80px;
+    border: 2px solid #929396;
+    cursor: pointer;
+    margin-top: 30px;
+}
+.content-block7 button:hover{
+    background-color: white;
+    border: 1px solid white;
+    color: black;
+}
+footer{
+    width: 100%;
+    height: 20%;
+    background-color: black;
+    position: relative;
+}
+.footer-links{
+    position: absolute;
+    
+    top: 0;
+    left: -5%;
+    height: 100%;
+    width: 50%;
+    padding-top: 2.5%;
+    color: white;
+    margin-left: 25%;
+}
+.footer-links p{
+    font-size: 15px;
+    
+    margin-bottom: 10px;
+}
+.footer-links a{
+    
+    font-size: 13px;
+    margin-right: 5px;
+    color: white;
+    text-decoration: none;
+   
+}
+.footer-links a:hover{
+    text-decoration: underline;
+}
+.social-icons{
+    position: absolute;
+    
+    top: 0;
+    right: -25%;
+    height: 100%;
+    width: 30%;
+   
+    color: white;
+    margin-right: 25%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+}
